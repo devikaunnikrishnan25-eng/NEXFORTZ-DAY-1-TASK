@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SensorBundle",
+  "description": "Nexforz IoT Lab telemetry bundle, schema version 1",
+  "type": "object",
+  "required": ["schema_version", "node_id", "fw_version", "ts", "temp_c", "humidity_pct", "time_valid"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "node_id":        { "type": "string", "minLength": 1 },
+    "fw_version":     { "type": "string", "minLength": 1 },
+    "ts":             { "type": "integer", "description": "Unix epoch seconds, 0 if time not synced" },
+    "temp_c":         { "type": "number", "minimum": -40, "maximum": 80 },
+    "humidity_pct":   { "type": "number", "minimum": 0, "maximum": 100 },
+    "time_valid":     { "type": "boolean" }
+  },
+  "additionalProperties": false
+}
