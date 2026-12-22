@@ -1,1 +1,14 @@
+# Secrets: never commit these
+secrets.h
+**/secrets.h
 
+# Arduino build output
+build/
+*.elf
+*.bin
+*.map
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
