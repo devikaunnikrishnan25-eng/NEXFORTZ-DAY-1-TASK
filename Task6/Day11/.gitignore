@@ -1,0 +1,13 @@
+# Wi-Fi details and broker IP
+secrets.h
+
+# Arduino build files
+build/
+*.bin
+*.elf
+
+# Editor and system files
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
